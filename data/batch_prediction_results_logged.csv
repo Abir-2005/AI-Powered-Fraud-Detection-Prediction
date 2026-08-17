@@ -1,0 +1,4 @@
+Amount,Balance_Before,Balance_After,Merchant_Risk_Score,Customer_Risk_Score,Login_Attempts,Failed_OTP_Attempts,Previous_Transactions_24h,Avg_Transaction_7d,Time_Since_Last_Transaction_Min,Transaction_Distance_km,VPN_Used,New_Device,Is_Weekend,Transaction_Hour,Fraud_Prediction,Fraud_Probability,Risk_Action_Tier
+150000.0,160000.0,10000.0,95.0,89.0,5,4,22,3000.0,1,6800.0,1,1,1,2,1,1.0,HIGH RISK (Immediate Hard Block)
+120.0,4500.0,4380.0,5.0,14.0,1,0,1,150.0,600,12.0,0,0,0,11,0,4.0610507662397276e-108,LOW RISK
+45000.0,47000.0,2000.0,65.0,72.0,2,1,4,42000.0,45,890.0,0,1,1,23,1,1.0,HIGH RISK (Immediate Hard Block)
